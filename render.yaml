@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: glowskin
+    env: node
+    plan: free
+    buildCommand: npm --prefix frontend install && npm --prefix frontend run build
+    startCommand: node backend-node/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_NAME
+        value: GlowSkin Admin
+      - key: ADMIN_EMAIL
+        value: admin@glowskin.app
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: ""
+      - key: AUTH_RATE_LIMIT
+        value: "15"

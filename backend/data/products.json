@@ -1,0 +1,8 @@
+﻿{
+  "products": [
+    {"id":"cleanser-cerave","slug":"hydrating-cleanser","name":"Hydrating Cleanser","brand":"CeraVe","type":"Cleanser","price":14,"rating":4.8,"skin":"All skin types","note":"A gentle, barrier-friendly daily wash","description":"A non-foaming daily cleanser for a comfortable cleanse.","ingredients":["Ceramides","Hyaluronic acid"],"concerns":["Dryness","Sensitivity"]},
+    {"id":"serum-minimalist","slug":"niacinamide-10","name":"Niacinamide 10%","brand":"Minimalist","type":"Serum","price":12,"rating":4.7,"skin":"Oily · Combination","note":"Helps balance shine and uneven tone","description":"A lightweight niacinamide serum for an uncomplicated routine.","ingredients":["Niacinamide","Zinc PCA"],"concerns":["Oiliness","Uneven tone"]},
+    {"id":"moisturizer-ordinary","slug":"daily-moisturizer","name":"Daily Moisturizer","brand":"The Ordinary","type":"Moisturizer","price":18,"rating":4.9,"skin":"Dry · Sensitive","note":"Lightweight moisture that lasts","description":"Daily hydration to support a comfortable skin barrier.","ingredients":["Squalane","Glycerin"],"concerns":["Dryness"]},
+    {"id":"sunscreen-neutrogena","slug":"ultra-sheer-spf-50","name":"Ultra Sheer SPF 50","brand":"Neutrogena","type":"Sunscreen","price":16,"rating":4.6,"skin":"All skin types","note":"Broad spectrum protection, every day","description":"Broad-spectrum sun protection for daily use. Reapply as directed on the product label.","ingredients":["UV filters"],"concerns":["Sun protection"]}
+  ]
+}

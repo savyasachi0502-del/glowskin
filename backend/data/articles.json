@@ -1,0 +1,7 @@
+﻿{
+  "articles": [
+    {"id":"routine-basics","slug":"simple-routine","title":"A simple routine your skin can stick with","tag":"Skin basics","time":"5 min read","image":"photo-1608248543803-ba4f8c70ae0b","summary":"Build a consistent routine around a few gentle essentials.","body":"Start with a gentle cleanser, moisturizer, and sunscreen in the morning. Add targeted products slowly, one at a time, so you can understand how your skin responds."},
+    {"id":"niacinamide-guide","slug":"niacinamide-guide","title":"What niacinamide does for your skin","tag":"Ingredients","time":"4 min read","image":"photo-1556229010-6c3f2c9ca5f8","summary":"A practical introduction to this familiar skincare ingredient.","body":"Niacinamide is a form of vitamin B3 used in many skincare products. It may support the skin barrier and improve the appearance of uneven tone. Patch test new products and follow their labels."},
+    {"id":"layering-guide","slug":"layering-skincare","title":"How to layer skincare without the guesswork","tag":"Routine tips","time":"6 min read","image":"photo-1601049541289-9b1b7bbbfe19","summary":"Keep product order straightforward and introduce actives gradually.","body":"A common routine order is cleanser, lightweight treatment, moisturizer, then sunscreen in the morning. Product directions vary, so follow the label and keep your routine comfortable."}
+  ]
+}

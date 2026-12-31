@@ -1,0 +1,23 @@
+﻿services:
+  mongodb:
+    image: mongo:7
+    container_name: glowskin-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - glowskin-data:/data/db
+  api:
+    build: ./backend
+    container_name: glowskin-api
+    restart: unless-stopped
+    environment:
+      MONGODB_URL: mongodb://mongodb:27017
+      MONGODB_DATABASE: glowskin
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongodb
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+volumes:
+  glowskin-data:
